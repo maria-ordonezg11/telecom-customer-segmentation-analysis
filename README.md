@@ -1,133 +1,150 @@
-# 📘 ConectaTel – Análisis de Uso y Segmentación de Clientes
+# 📘 ConectaTel – Customer Usage and Segmentation Analysis
+### Customer analytics project focused on usage behavior, segmentation, outlier detection, and business insights for a telecommunications company using Python and exploratory data analysis.
 
-## 🧩 Introducción
-Este proyecto analiza el comportamiento de los usuarios de **ConectaTel**, una empresa de telecomunicaciones que opera en México y Colombia.
+## 🧩 Introduction
+This project analyzes customer behavior for ConectaTel, a telecommunications company operating in Mexico and Colombia.
 
-A partir de tres fuentes de datos (planes, usuarios y uso real del servicio), se realiza un flujo completo de:
+Using three data sources (plans, users, and service usage records), the project covers a complete analytics workflow involving:
 
-- Exploración de datos
-- Limpieza
-- Análisis
-- Segmentación
+- Data exploration
+- Data cleaning
+- Data analysis
+- Customer segmentation
 
-El objetivo es identificar patrones de consumo y descubrir oportunidades comerciales basadas en datos.
-
----
-
-## 🎯 Objetivo del proyecto
-
-Construir una visión clara y accionable del comportamiento de los clientes de ConectaTel, identificando:
-
-- Patrones de uso de llamadas y mensajes
-- Segmentos de clientes según edad y nivel de uso
-- Comportamientos atípicos (*outliers*)
-- Oportunidades para optimizar planes y mejorar la experiencia del usuario
+The objective is to identify usage patterns and uncover data-driven business opportunities.
 
 ---
 
-## 📂 Datasets utilizados
+## 🎯 Project Objective
+
+Build a clear and actionable understanding of ConectaTel's customer behavior by identifying:
+
+- Calling and messaging usage patterns
+- Customer segments based on age and usage levels
+- Atypical behaviors (outliers)
+- Opportunities to optimize service plans and improve customer experience
+
+---
+
+## 📂 Datasets Used
 
 ### 📄 `plans.csv`
-Contiene información de los planes actuales:
+Contains information about current subscription plans:
 
-- Nombre del plan  
-- Minutos incluidos  
-- Mensajes incluidos  
-- GB incluidos  
-- Costo mensual  
+- Plan name
+- Included call minutes
+- Included text messages
+- Included data allowance (GB)
+- Monthly subscription cost  
 
 ---
 
 ### 📄 `users_latam.csv`
-Información de los usuarios:
+Contains customer information:
 
-- `user_id`  
-- Edad  
-- Ciudad  
-- Fecha de registro  
-- Plan contratado  
+- user_id
+- Age
+- City
+- Registration date
+- Subscription plan
 
 ---
 
 ### 📄 `usage.csv`
-Detalles del uso real del servicio:
+Contains actual service usage data:
 
-- Cantidad de llamadas  
-- Minutos utilizados  
-- Cantidad de mensajes  
-
----
-
-## 🔍 Etapas del análisis
-
-### 🧪 1. Exploración inicial de los datos
-- Revisión de estructura
-- Tipos de datos
-- Identificación de valores faltantes
+- Number of calls
+- Minutes used
+- Number of messages sent 
 
 ---
 
-### 🧹 2. Limpieza de datos
-- Corrección de tipos de datos
-- Manejo de valores atípicos
-- Validación de rangos
+## 🔍 Analysis Stages
+
+### 🧪 1. Initial Data Exploration
+- Dataset structure review
+- Data type validation
+- Missing value identification
 
 ---
 
-### 📊 3. Análisis exploratorio (EDA)
-- Distribuciones
-- Boxplots
-- Identificación de *outliers*
+### 🧹 2. Data Cleaning
+- Data type corrections
+- Outlier handling
+- Range validation
 
 ---
 
-### 👥 4. Segmentación de clientes
+### 📊 3. Exploratory Data Analysis (EDA)
+Performed analyses including:
 
-Se construyen segmentos con base en:
+- Distribution analysis
+- Box plots
+- Outlier detection
 
-- **Nivel de uso**:
-  - Bajo  
-  - Medio  
-  - Alto  
-
-- **Edad**:
-  - Joven  
-  - Adulto  
-  - Adulto mayor  
+The objective was to understand customer behavior and identify unusual patterns.
 
 ---
 
-### 📈 5. Visualización de resultados
-- Gráficos categóricos  
-- Comparaciones entre segmentos  
+### 👥 4. Customer Segmentation
+
+Customer groups were created based on two main dimensions:
+
+- **Usage Level**:
+  - Low Usage
+  - Medium Usage
+  - High Usage  
+
+- **Age Group**:
+  - Young Adults
+  - Adults
+  - Senior Adults  
+
+These segments provide a more detailed view of customer behavior and preferences.
 
 ---
 
-### 💡 6. Insights ejecutivos para stakeholders
-- Hallazgos clave  
-- Implicaciones comerciales  
-- Recomendaciones estratégicas  
+### 📈 5. Data Visualization
+Results were presented through:
+
+- Categorical charts
+- Segment comparisons
+- Usage behavior visualizations
+
+The visualizations help communicate findings effectively to both technical and business stakeholders
 
 ---
 
-## ▶️ Cómo ejecutar el notebook
+### 💡 6. Executive Insights for Stakeholders
+The analysis concludes with:
 
-Puedes ejecutar el análisis fácilmente en Google Colab:
-
-1. Entra a este repositorio  
-2. Haz clic en el notebook  
-3. Selecciona **"Open in Colab"**  
-4. Ejecuta las celdas de arriba hacia abajo  
+- Key findings
+- Business implications
+- Strategic recommendations
+- 
+Designed to support decision-making and customer-centric strategies.
 
 ---
 
-## 🚀 Resultado esperado
+## ▶️ How to Run the Notebook
 
-Al finalizar el proyecto se contará con:
+You can easily run the analysis using Google Colab:
 
-- Datos limpios y listos para análisis  
-- Segmentación clara de clientes  
-- Identificación de patrones de consumo  
-- Insights accionables para negocio  
-- Visualizaciones listas para comunicar resultados  
-``
+1. Open this repository
+2. Click on the notebook file
+3. Select "Open in Colab"
+4. Run the cells from top to bottom
+
+---
+
+## 🚀 Expected Outcomes
+
+This analysis helps telecommunications companies:
+
+- Better understand customer behavior
+- Identify high-value customer segments
+- Detect abnormal usage patterns
+- Improve plan offerings
+- Enhance customer retention strategies
+- Support data-driven decision-making
+
